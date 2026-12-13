@@ -1,5 +1,7 @@
 ﻿# Cyberpunk 2077 en AZERTY
 
+![Icône du projet](assets/Avatar.png)
+
 Passe Cyberpunk 2077 (version PC Steam) en AZERTY, y compris les touches que le menu des commandes ne permet pas de modifier, et corrige l'éclairage des claviers Razer Chroma en conséquence.
 
 ## Le problème
