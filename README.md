@@ -22,19 +22,21 @@ Le script peut être relancé sans risque : ce qui est déjà fait est ignoré.
 
 - Windows, Cyberpunk 2077 installé par Steam (sinon, préciser le dossier avec `-GameDir`).
 - PowerShell lancé en administrateur (le dossier Steam est protégé).
-- Pour l'éclairage : Visual Studio avec les outils C++ (charge de travail « Développement Desktop en C++ »), afin de compiler la correction.
+- Pour compiler soi-même la correction de l'éclairage : Visual Studio avec les outils C++ (charge de travail « Développement Desktop en C++ »).
 
 ## Installation
 
-Jeu fermé, depuis le dossier du dépôt :
+Jeu fermé :
 
-1. Compiler la correction de l'éclairage (inutile sans clavier Razer) :
+1. Récupérer la correction de l'éclairage (inutile sans clavier Razer), au choix :
+   - télécharger l'archive `Cyberpunk2077.Azerty-<version>.zip` de la [dernière release](https://github.com/jrmbbch/Cyberpunk2077.Azerty/releases/latest) et l'extraire : elle contient le script et la DLL compilée au bon emplacement ;
+   - ou la compiler depuis le dossier du dépôt :
 
-   ```powershell
-   powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\ChromaAzerty\build.ps1
-   ```
+     ```powershell
+     powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\ChromaAzerty\build.ps1
+     ```
 
-2. Dans un PowerShell administrateur, lancer le script :
+2. Dans un PowerShell administrateur, depuis le dossier extrait ou celui du dépôt, lancer le script :
 
    ```powershell
    powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\CP2077-Azerty.ps1
@@ -42,7 +44,7 @@ Jeu fermé, depuis le dossier du dépôt :
 
 3. Lancer le jeu une fois, le quitter, puis relancer le script : le jeu doit d'abord avoir lu les nouvelles valeurs par défaut pour que tes réglages enregistrés puissent être corrigés.
 
-Après une mise à jour du jeu ou une vérification des fichiers par Steam, refaire les étapes 2 et 3. Si la mise à jour remplace la bibliothèque Razer par une nouvelle version, refaire aussi l'étape 1.
+Après une mise à jour du jeu ou une vérification des fichiers par Steam, refaire les étapes 2 et 3. Si la mise à jour remplace la bibliothèque Razer par une nouvelle version, recompiler la correction : la DLL des releases est construite sur la liste des fonctions de la version 1.0.0.10 de cette bibliothèque.
 
 ## Retour au QWERTY
 
