@@ -1,0 +1,10 @@
+[*]
+charset = utf-8-bom
+end_of_line = crlf
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+# Fichiers lus par des outils qui gèrent mal un BOM en tête
+# (cmd.exe, par exemple, l'interprète comme du texte dans les consoles non UTF-8).
+[{*.cmd,*.bat,*.json,*.sh,.editorconfig,.gitattributes,.gitignore}]
+charset = utf-8
